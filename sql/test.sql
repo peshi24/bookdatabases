@@ -1,0 +1,2 @@
+USE librarymanagement;
+SHOW TABLES;
