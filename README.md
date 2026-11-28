@@ -106,6 +106,13 @@ java -cp ".;../mysql-connector-j-26.10.0.jar" Main
 ```bash
 java -cp ".:../mysql-connector-j-26.10.0.jar" Main
 ```
+or
+
+run:
+
+```bash
+java -cp ".:../mysql-connector-j-26.10.0.jar;backend" Main
+```
 
 If `System.console()` is unavailable, the application reads the password from standard input.
 
@@ -147,6 +154,9 @@ If `System.console()` is unavailable, the application reads the password from st
 - Make sure MySQL Server is running.
 - Verify your password and database name.
 - Check the database URL and `USER` value in `backend/Main.java`.
+
+**Database doesn't have all the correct tables**
+- Run test.sql to verify that the database has all the tables that it needs
 
 **`ClassNotFoundException: com.mysql.cj.jdbc.Driver`**
 - Make sure `mysql-connector-j-26.10.0.jar` is included in both compile and run commands.
